@@ -76,11 +76,11 @@ export const mentors: Mentor[] = [
     mentorshipFocus: 'Life Transformation, Master NLP & Human Capital Growth',
     isFounder: true,
     shortBio:
-      'Founder and Lead Coach at Shivi specializing in deep personal transformation, certified Neuro-Linguistic Programming (NLP), emotional intelligence, and human capital growth.',
+      'Founder and Lead Coach at Ovoid Solution specializing in deep personal transformation, certified Neuro-Linguistic Programming (NLP), emotional intelligence, and human capital growth.',
     fullBio: [
-      'Dr. Shivani Koccher Dhand is the founder of Shivi and a dedicated Life Coach, certified NLP Practitioner, HR & Human Capital Expert, and Educator based in Phagwara, Punjab.',
+      'Dr. Shivani Koccher Dhand is the founder of Ovoid Solution and a dedicated Life Coach, certified NLP Practitioner, HR & Human Capital Expert, and Educator based in Phagwara, Punjab.',
       'With over 15 years of rich experience across education, human capital development, and personal coaching, Dr. Shivani brings a deeply human, practical, and evidence-informed approach to individual and organizational growth.',
-      'She founded Shivi with a clear mission: to help individuals and teams unlock their highest human potential, overcome limiting beliefs, and create lives and workplace cultures of greater clarity, confidence, and purpose.',
+      'She founded Ovoid Solution with a clear mission: to help individuals and teams unlock their highest human potential, overcome limiting beliefs, and create lives and workplace cultures of greater clarity, confidence, and purpose.',
     ],
     expertise: [
       'Life Coaching & Transformation',
@@ -90,7 +90,7 @@ export const mentors: Mentor[] = [
       'Mindset & Resilience Coaching',
     ],
     credentials: [
-      'Founder & Lead Life Coach at Shivi',
+      'Founder & Lead Life Coach at Ovoid Solution',
       'Certified Master NLP Practitioner',
       'HR & Human Capital Expert | 15+ Years Experience',
       'Educator & Keynote Speaker on Human Potential',

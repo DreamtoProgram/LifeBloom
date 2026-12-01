@@ -182,7 +182,7 @@ export default function PersonalDiscoveryPage() {
             {/* Top Brand Tag */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#EDE7EE] shadow-xs mb-4">
               <span className="font-serif font-bold text-xs text-[#865CB5] tracking-widest uppercase">
-                LIFEBLOOM
+                OVOID SOLUTION
               </span>
               <span className="text-[#EDE7EE]">•</span>
               <span className="font-sans text-[11px] font-medium text-[#6E6872] tracking-wider uppercase">

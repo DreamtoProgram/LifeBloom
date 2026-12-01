@@ -10,9 +10,10 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shivi.sbs';
 export const metadata: Metadata = {
   title: 'Meet Our Expert Mentors & Book an Appointment',
   description:
-    'Connect with experienced mentors and life coaches at Shivi. Explore mentor profiles, book dedicated appointments with Dr. Shivani Koccher Dhand and Dr. Priyanka Chhibber, or send an inquiry.',
+    'Connect with experienced mentors and life coaches at Ovoid Solution. Explore mentor profiles, book dedicated appointments with Dr. Shivani Koccher Dhand and Dr. Priyanka Chhibber, or send an inquiry.',
   keywords: [
-    'Shivi mentors',
+    'Ovoid Solution mentors',
+    'ovoidsolution',
     'Meet our mentors',
     'Dr Shivani Koccher Dhand',
     'Dr Priyanka Chhibber',
@@ -21,15 +22,15 @@ export const metadata: Metadata = {
     'HR mentor India',
     'SHRM certified mentor',
     'Lovely Professional University HR mentor',
-    'Contact Shivi',
+    'Contact Ovoid Solution',
   ],
   alternates: {
     canonical: `${SITE_URL}/contact`,
   },
   openGraph: {
-    title: 'Meet Our Expert Mentors & Book an Appointment | Shivi',
+    title: 'Meet Our Expert Mentors & Book an Appointment | Ovoid Solution',
     description:
-      'Connect with experienced mentors who understand your journey. Explore mentor profiles, schedule 1-on-1 consultations, or reach out to Shivi.',
+      'Connect with experienced mentors who understand your journey. Explore mentor profiles, schedule 1-on-1 consultations, or reach out to Ovoid Solution.',
     url: `${SITE_URL}/contact`,
     type: 'website',
     images: [
@@ -37,14 +38,14 @@ export const metadata: Metadata = {
         url: '/founder.jpg',
         width: 1200,
         height: 630,
-        alt: 'Meet Our Mentors at Shivi',
+        alt: 'Meet Our Mentors at Ovoid Solution',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Meet Our Expert Mentors & Book an Appointment | Shivi',
-    description: 'Explore mentor profiles and book an appointment with Dr. Shivani and our coaching mentors at Shivi.',
+    title: 'Meet Our Expert Mentors & Book an Appointment | Ovoid Solution',
+    description: 'Explore mentor profiles and book an appointment with Dr. Priyanka Chhibber and Dr. Shivani Koccher Dhand at Ovoid Solution.',
     images: ['/founder.jpg'],
   },
 };
@@ -58,12 +59,12 @@ export default function ContactPage() {
   const contactPageSchema = {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
-    name: 'Mentors & Contact at Shivi',
+    name: 'Mentors & Contact at Ovoid Solution',
     url: `${SITE_URL}/contact`,
-    description: 'Explore expert mentors and connect with Dr. Shivani Koccher Dhand for coaching and appointment booking.',
+    description: 'Explore expert mentors and connect with Ovoid Solution for coaching and appointment booking.',
     mainEntity: {
       '@type': 'ProfessionalService',
-      name: 'Shivi',
+      name: 'Ovoid Solution',
       url: SITE_URL,
       email: 'lifebloom.support@gmail.com',
       telephone: '+91 63771 35420',

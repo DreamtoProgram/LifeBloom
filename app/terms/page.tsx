@@ -4,13 +4,13 @@ import { Container } from '@/components/ui';
 export const metadata: Metadata = {
   title: 'Terms & Conditions',
   description:
-    'Read the terms and conditions governing coaching services, website use, workshops, and bookings with Shivi and Dr. Shivani Koccher Dhand.',
+    'Read the terms and conditions governing coaching services, website use, workshops, and bookings with Ovoid Solution and Dr. Shivani Koccher Dhand.',
   alternates: {
     canonical: 'https://www.shivi.sbs/terms',
   },
   openGraph: {
-    title: 'Terms & Conditions | Shivi',
-    description: 'Terms and conditions for coaching sessions, workshops, and website services at Shivi.',
+    title: 'Terms & Conditions | Ovoid Solution',
+    description: 'Terms and conditions for coaching sessions, workshops, and website services at Ovoid Solution.',
     url: 'https://www.shivi.sbs/terms',
   },
 };
@@ -37,14 +37,14 @@ export default function TermsPage() {
           <section>
             <h2 className="font-serif text-2xl font-semibold text-[#25222A] mb-3">1. Acceptance of Terms</h2>
             <p>
-              By accessing the Shivi website (<a href="https://www.shivi.sbs" className="text-[#9B70C7]">shivi.sbs</a>), scheduling a discovery call, or enrolling in any coaching, workshop, or assessment program with Dr. Shivani Koccher Dhand, you agree to comply with and be bound by these Terms and Conditions.
+              By accessing the Ovoid Solution website (<a href="https://www.shivi.sbs" className="text-[#9B70C7]">shivi.sbs</a>), scheduling a discovery call, or enrolling in any coaching, workshop, or assessment program with Dr. Shivani Koccher Dhand, you agree to comply with and be bound by these Terms and Conditions.
             </p>
           </section>
 
           <section>
             <h2 className="font-serif text-2xl font-semibold text-[#25222A] mb-3">2. Nature of Services</h2>
             <p>
-              Shivi provides personal life coaching, career coaching, Neuro-Linguistic Programming (NLP) coaching, mindfulness practices, emotional intelligence development, and corporate workshops.
+              Ovoid Solution provides personal life coaching, career coaching, Neuro-Linguistic Programming (NLP) coaching, mindfulness practices, emotional intelligence development, and corporate workshops.
             </p>
             <p className="mt-2">
               Coaching is a partnership between coach and client designed to facilitate the creation and development of personal, professional, or business goals. Coaching requires the active participation, responsibility, and commitment of the client.
@@ -65,7 +65,7 @@ export default function TermsPage() {
           <section>
             <h2 className="font-serif text-2xl font-semibold text-[#25222A] mb-3">4. Intellectual Property</h2>
             <p>
-              All materials, assessments, text, graphics, logos, workshop slides, and original frameworks appearing on this website and in coaching programs are the intellectual property of Shivi and Dr. Shivani Koccher Dhand. Unauthorized reproduction, distribution, or commercial exploitation is prohibited without written consent.
+              All materials, assessments, text, graphics, logos, workshop slides, and original frameworks appearing on this website and in coaching programs are the intellectual property of Ovoid Solution and Dr. Shivani Koccher Dhand. Unauthorized reproduction, distribution, or commercial exploitation is prohibited without written consent.
             </p>
           </section>
 

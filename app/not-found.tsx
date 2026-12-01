@@ -5,7 +5,7 @@ import { Container, LavenderDivider } from '@/components/ui';
 export default function NotFound() {
   return (
     <div className="pt-[100px] pb-24 min-h-[70vh] flex items-center bg-white">
-      <title>404: Page Not Found | Shivi</title>
+      <title>404: Page Not Found | Ovoid Solution</title>
       <meta name="robots" content="noindex, nofollow" />
       <Container className="text-center max-w-2xl mx-auto py-12">
         {/* Subtle pill */}

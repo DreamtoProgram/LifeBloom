@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/insights`,
   },
   openGraph: {
-    title: 'Insights & Thought Leadership | Shivi',
+    title: 'Insights & Thought Leadership | Ovoid Solution',
     description:
       'Perspectives and thought leadership on life coaching, human potential, and mindfulness by Dr. Shivani Koccher Dhand.',
     url: `${SITE_URL}/insights`,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Insights & Thought Leadership | Shivi',
+    title: 'Insights & Thought Leadership | Ovoid Solution',
     description: 'Articles and insights on emotional intelligence, life coaching, and human development.',
   },
 };
@@ -36,12 +36,12 @@ export default function InsightsPage() {
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': 'Blog',
-    name: 'Shivi Insights',
+    name: 'Ovoid Solution Insights',
     description: 'Thought leadership and articles on life coaching, leadership, and emotional intelligence.',
     url: `${SITE_URL}/insights`,
     publisher: {
       '@type': 'Organization',
-      name: 'Shivi',
+      name: 'Ovoid Solution',
       url: SITE_URL,
     },
     blogPost: insights.map((i) => ({

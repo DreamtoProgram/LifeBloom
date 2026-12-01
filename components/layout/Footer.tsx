@@ -52,17 +52,17 @@ export function Footer() {
           {/* Brand column */}
           <div className="lg:col-span-2">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2.5 mb-4" aria-label="Shivi — Home">
+            <Link href="/" className="flex items-center gap-2.5 mb-4" aria-label="Ovoid Solution — Home">
               <FooterLogoMark />
               <div>
-                <div className="font-serif text-xl font-semibold leading-none text-[#25222A]">Shivi</div>
+                <div className="font-serif text-xl font-semibold leading-none text-[#25222A]">Ovoid Solution</div>
                 <div className="text-[10px] font-sans text-[#6E6872] tracking-[0.12em] uppercase mt-0.5">
                   Empower. Transform. Grow.
                 </div>
               </div>
             </Link>
             <p className="font-sans text-sm text-[#6E6872] leading-relaxed mb-4 max-w-xs">
-              Shivi is a life coaching and personal development platform dedicated to helping individuals and organizations unlock their potential and create meaningful change.
+              Ovoid Solution is a life coaching and personal development platform dedicated to helping individuals and organizations unlock their potential and create meaningful change.
             </p>
             {/* Contact details */}
             <div className="space-y-1.5 mb-6 text-xs font-sans text-[#6E6872]">
@@ -86,7 +86,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 sm:w-8 sm:h-8 rounded-full border border-[#EDE7EE] flex items-center justify-center text-[#6E6872] hover:text-[#9B70C7] hover:border-[#C9A5E8] hover:scale-105 transition-all duration-200"
-                aria-label="Shivi on Instagram"
+                aria-label="Ovoid Solution on Instagram"
               >
                 <InstagramIcon />
               </a>
@@ -95,7 +95,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 sm:w-8 sm:h-8 rounded-full border border-[#EDE7EE] flex items-center justify-center text-[#6E6872] hover:text-[#9B70C7] hover:border-[#C9A5E8] hover:scale-105 transition-all duration-200"
-                aria-label="Shivi on LinkedIn"
+                aria-label="Ovoid Solution on LinkedIn"
               >
                 <LinkedInIcon />
               </a>
@@ -104,7 +104,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 sm:w-8 sm:h-8 rounded-full border border-[#EDE7EE] flex items-center justify-center text-[#6E6872] hover:text-[#9B70C7] hover:border-[#C9A5E8] hover:scale-105 transition-all duration-200"
-                aria-label="Shivi on Facebook"
+                aria-label="Ovoid Solution on Facebook"
               >
                 <FacebookIcon />
               </a>
@@ -113,7 +113,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 sm:w-8 sm:h-8 rounded-full border border-[#EDE7EE] flex items-center justify-center text-[#6E6872] hover:text-[#9B70C7] hover:border-[#C9A5E8] hover:scale-105 transition-all duration-200"
-                aria-label="Shivi on YouTube"
+                aria-label="Ovoid Solution on YouTube"
               >
                 <YoutubeIcon />
               </a>
@@ -217,7 +217,7 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-sans text-xs text-[#6E6872] text-center sm:text-left">
-            © {new Date().getFullYear()} Shivi. All Rights Reserved.
+            © {new Date().getFullYear()} Ovoid Solution. All Rights Reserved.
           </p>
           <nav aria-label="Legal navigation">
             <ul className="flex flex-wrap items-center gap-x-3 sm:gap-x-4 gap-y-2 justify-center sm:justify-end" role="list">
@@ -248,10 +248,17 @@ export function Footer() {
 
 function FooterLogoMark() {
   return (
-    <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-      <circle cx="20" cy="20" r="19" stroke="#C9A5E8" strokeWidth="1.5" />
-      <path d="M20 10 C14 16, 12 22, 20 30 C28 22, 26 16, 20 10z" fill="#9B70C7" opacity="0.9" />
-      <path d="M13 17 Q20 12, 27 17" stroke="#E99AB8" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+    <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <circle cx="32" cy="32" r="30" fill="#FCF8FB" stroke="#C9A5E8" strokeWidth="2.2" />
+      <path d="M30.5 46.5 C21 47.5, 13.5 43.5, 11.5 36.5 C18 36.5, 24.5 40, 30.5 46.5 Z" fill="#F7C2D7" stroke="#9B70C7" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M33.5 46.5 C43 47.5, 50.5 43.5, 52.5 36.5 C46 36.5, 39.5 40, 33.5 46.5 Z" fill="#F7C2D7" stroke="#9B70C7" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M30.5 46 C19.5 43, 13 34.5, 14 25 C21 27, 26 35, 30.5 46 Z" fill="#DFC7F4" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M33.5 46 C44.5 43, 51 34.5, 50 25 C43 27, 38 35, 33.5 46 Z" fill="#DFC7F4" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M31 45.5 C21.5 39, 19.5 27.5, 23 18 C27.5 23, 29.5 33.5, 31 45.5 Z" fill="#C9A5E8" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M33 45.5 C42.5 39, 44.5 27.5, 41 18 C36.5 23, 34.5 33.5, 33 45.5 Z" fill="#C9A5E8" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M32 46 C24.5 37, 24.5 23.5, 32 13.5 C39.5 23.5, 39.5 37, 32 46 Z" fill="#9B70C7" stroke="#6E3587" strokeWidth="1.25" strokeLinejoin="round" />
+      <path d="M32 18.5 C30 26, 30 35, 32 42.5" stroke="#FFFFFF" strokeWidth="1.2" strokeLinecap="round" opacity="0.6" />
+      <path d="M21 49.5 Q32 52.5, 43 49.5" stroke="#E99AB8" strokeWidth="2.2" strokeLinecap="round" fill="none" />
     </svg>
   );
 }

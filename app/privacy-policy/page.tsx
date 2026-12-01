@@ -4,13 +4,13 @@ import { Container, LavenderDivider } from '@/components/ui';
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'Read Shivi’s Privacy Policy. Learn how we handle, respect, and safeguard your personal information and coaching confidentiality.',
+    'Read Ovoid Solution’s Privacy Policy. Learn how we handle, respect, and safeguard your personal information and coaching confidentiality.',
   alternates: {
     canonical: 'https://www.shivi.sbs/privacy-policy',
   },
   openGraph: {
-    title: 'Privacy Policy | Shivi',
-    description: 'Learn how Shivi collects, protects, and handles personal data and coaching communications.',
+    title: 'Privacy Policy | Ovoid Solution',
+    description: 'Learn how Ovoid Solution collects, protects, and handles personal data and coaching communications.',
     url: 'https://www.shivi.sbs/privacy-policy',
   },
 };
@@ -37,7 +37,7 @@ export default function PrivacyPolicyPage() {
           <section>
             <h2 className="font-serif text-2xl font-semibold text-[#25222A] mb-3">1. Our Commitment to Your Privacy</h2>
             <p>
-              At Shivi (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), founded by Dr. Shivani Koccher Dhand, we recognize that personal and professional growth requires deep trust. We are strictly committed to safeguarding the privacy and confidentiality of our clients, website visitors, and community members.
+              At Ovoid Solution (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), founded by Dr. Shivani Koccher Dhand, we recognize that personal and professional growth requires deep trust. We are strictly committed to safeguarding the privacy and confidentiality of our clients, website visitors, and community members.
             </p>
           </section>
 

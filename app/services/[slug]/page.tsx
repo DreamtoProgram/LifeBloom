@@ -15,7 +15,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
-  if (!service) return { title: 'Service Not Found | Shivi' };
+  if (!service) return { title: 'Service Not Found | Ovoid Solution' };
   
   const pageUrl = `${SITE_URL}/services/${slug}`;
 
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       canonical: pageUrl,
     },
     openGraph: {
-      title: `${service.title} | Shivi`,
+      title: `${service.title} | Ovoid Solution`,
       description: service.shortDescription,
       url: pageUrl,
       type: 'website',
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${service.title} | Shivi`,
+      title: `${service.title} | Ovoid Solution`,
       description: service.shortDescription,
       images: ['/founder.jpg'],
     },

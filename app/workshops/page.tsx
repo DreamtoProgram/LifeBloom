@@ -8,20 +8,20 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shivi.sbs';
 export const metadata: Metadata = {
   title: 'Workshops & Corporate Programs | Leadership & Wellbeing',
   description:
-    'Shivi delivers corporate development programs covering leadership, emotional intelligence, mindfulness, stress management and employee wellbeing for organizations and institutions.',
+    'Ovoid Solution delivers corporate development programs covering leadership, emotional intelligence, mindfulness, stress management and employee wellbeing for organizations and institutions.',
   alternates: {
     canonical: `${SITE_URL}/workshops`,
   },
   openGraph: {
-    title: 'Workshops & Corporate Programs | Shivi',
+    title: 'Workshops & Corporate Programs | Ovoid Solution',
     description:
-      'Interactive leadership, emotional intelligence, and mindfulness workshops with Dr. Shivani Koccher Dhand.',
+      'Interactive leadership, emotional intelligence, and mindfulness workshops at Ovoid Solution.',
     url: `${SITE_URL}/workshops`,
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Workshops & Corporate Programs | Shivi',
+    title: 'Workshops & Corporate Programs | Ovoid Solution',
     description: 'Empower your teams with high-impact workshops in leadership, emotional intelligence, and mindfulness.',
   },
 };
@@ -110,7 +110,7 @@ export default function WorkshopsPage() {
               <span className="text-[#9B70C7] italic">Development Programs</span>
             </h1>
             <p className="font-sans text-base text-[#6E6872] leading-relaxed mb-8">
-              Shivi partners with organizations and educational institutions to design and deliver impactful workshops and development programs.
+              Ovoid Solution partners with organizations and educational institutions to design and deliver impactful workshops and development programs.
             </p>
             <Button href="/contact" variant="primary" size="lg" icon={<ArrowIcon />}>
               Enquire About Workshops
@@ -169,7 +169,7 @@ export default function WorkshopsPage() {
               Let's Design the Right Program for Your Organization
             </h2>
             <p className="font-sans text-base text-[#6E6872] mb-8 max-w-lg mx-auto">
-              All Shivi workshops can be customized to suit your organization's goals, culture and team size.
+              All Ovoid Solution workshops can be customized to suit your organization&apos;s goals, culture and team size.
             </p>
             <Button href="/contact" variant="primary" size="lg" icon={<ArrowIcon />}>
               Get in Touch

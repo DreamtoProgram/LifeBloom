@@ -9,12 +9,12 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shivi.sbs';
 export const metadata: Metadata = {
   title: 'Who We Help | Personalized Coaching for Students, Leaders & Professionals',
   description:
-    'Shivi works with students, working professionals, people in life transitions, aspiring leaders, women seeking growth, and organizations. Discover the guidance we offer for your journey.',
+    'Ovoid Solution works with students, working professionals, people in life transitions, aspiring leaders, women seeking growth, and organizations. Discover the guidance we offer for your journey.',
   alternates: {
     canonical: `${SITE_URL}/who-we-help`,
   },
   openGraph: {
-    title: 'Who We Help | Shivi Coaching',
+    title: 'Who We Help | Ovoid Solution Coaching',
     description:
       'Personalized life and leadership coaching tailored for students, professionals, career changers, leaders, and organizations.',
     url: `${SITE_URL}/who-we-help`,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Who We Help | Shivi Coaching',
+    title: 'Who We Help | Ovoid Solution Coaching',
     description: 'Guiding individuals and teams through meaningful personal and career transitions.',
   },
 };
@@ -60,7 +60,7 @@ export default function WhoWeHelpPage() {
               <span className="text-[#9B70C7] italic">Every Journey</span>
             </h1>
             <p className="font-sans text-base text-[#6E6872] leading-relaxed">
-              Whether you are navigating a career change, seeking more from life, building your leadership, or developing your organization — Shivi is here to support you.
+              Whether you are navigating a career change, seeking more from life, building your leadership, or developing your organization — Ovoid Solution is here to support you.
             </p>
           </AnimatedSection>
         </Container>

@@ -103,7 +103,7 @@ pages.forEach(p => {
   if (p.file.includes('_not-found')) return;
   console.log(`[${p.file}] => "${p.title}"`);
   if (!p.title) console.error(`  FAIL: Missing title in ${p.file}`);
-  if (p.title && p.title.includes('Shivi | Shivi')) {
+  if (p.title && (p.title.includes('Ovoid Solution | Ovoid Solution') || p.title.includes('Shivi | Shivi'))) {
     console.error(`  FAIL: Duplicate brand suffix in title: "${p.title}"`);
   }
   const count = titlesMap.get(p.title) || [];

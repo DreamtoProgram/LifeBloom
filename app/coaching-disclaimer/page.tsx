@@ -4,13 +4,13 @@ import { Container } from '@/components/ui';
 export const metadata: Metadata = {
   title: 'Coaching Disclaimer',
   description:
-    'Important coaching and wellbeing disclaimer from Shivi. Life coaching and NLP practices are forward-focused developmental frameworks, not medical or psychiatric healthcare.',
+    'Important coaching and wellbeing disclaimer from Ovoid Solution. Life coaching and NLP practices are forward-focused developmental frameworks, not medical or psychiatric healthcare.',
   alternates: {
     canonical: 'https://www.shivi.sbs/coaching-disclaimer',
   },
   openGraph: {
-    title: 'Coaching Disclaimer | Shivi',
-    description: 'Understand the scope, purpose, and professional boundaries of coaching services with Shivi.',
+    title: 'Coaching Disclaimer | Ovoid Solution',
+    description: 'Understand the scope, purpose, and professional boundaries of coaching services with Ovoid Solution.',
     url: 'https://www.shivi.sbs/coaching-disclaimer',
   },
 };
@@ -37,7 +37,7 @@ export default function CoachingDisclaimerPage() {
           <section className="p-6 rounded-2xl bg-[#EEE7FA]/60 border border-[#C9A5E8]/40">
             <h2 className="font-serif text-xl font-semibold text-[#25222A] mb-2">Essential Notice</h2>
             <p className="text-sm sm:text-base leading-relaxed text-[#25222A]">
-              Life coaching, NLP (Neuro-Linguistic Programming), emotional intelligence training, and personal discovery assessments offered by Shivi and Dr. Shivani Koccher Dhand are designed exclusively for personal development, goal-setting, self-reflection, and career growth. They do <strong>not</strong> constitute medical, psychiatric, psychological, or clinical mental health treatment.
+              Life coaching, NLP (Neuro-Linguistic Programming), emotional intelligence training, and personal discovery assessments offered by Ovoid Solution and Dr. Shivani Koccher Dhand are designed exclusively for personal development, goal-setting, self-reflection, and career growth. They do <strong>not</strong> constitute medical, psychiatric, psychological, or clinical mental health treatment.
             </p>
           </section>
 
@@ -65,7 +65,7 @@ export default function CoachingDisclaimerPage() {
           <section>
             <h2 className="font-serif text-2xl font-semibold text-[#25222A] mb-3">4. Client Autonomy &amp; Decision-Making</h2>
             <p>
-              As a coaching client, you maintain 100% autonomy and responsibility for all personal, financial, career, relationship, and lifestyle decisions made during or following your coaching journey. Shivi and Dr. Shivani Koccher Dhand are not liable for any outcomes arising from personal decisions made by clients.
+              As a coaching client, you maintain 100% autonomy and responsibility for all personal, financial, career, relationship, and lifestyle decisions made during or following your coaching journey. Ovoid Solution and Dr. Shivani Koccher Dhand are not liable for any outcomes arising from personal decisions made by clients.
             </p>
           </section>
 

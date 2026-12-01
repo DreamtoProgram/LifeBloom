@@ -41,7 +41,7 @@ export function ReportView({ analysis }: ReportViewProps) {
       const link = document.createElement('a');
       link.href = url;
       const safeName = (analysis.clientName || 'Client').replace(/[^a-zA-Z0-9]/g, '_');
-      link.download = `LifeBloom_Personal_Discovery_Report_${safeName}.pdf`;
+      link.download = `Ovoid_Solution_Personal_Discovery_Report_${safeName}.pdf`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -119,7 +119,7 @@ export function ReportView({ analysis }: ReportViewProps) {
             onClick={() => handleLeavePage('/')}
             className="font-sans text-xs font-semibold text-emerald-700 hover:text-emerald-900 underline shrink-0 cursor-pointer"
           >
-            Return to LifeBloom Home →
+            Return to Ovoid Solution Home →
           </button>
         </div>
       )}
@@ -131,7 +131,7 @@ export function ReportView({ analysis }: ReportViewProps) {
           <div>
             <div className="flex items-center gap-2 mb-2">
               <span className="font-serif font-bold text-base text-[#865CB5] tracking-widest uppercase">
-                LIFEBLOOM
+                OVOID SOLUTION
               </span>
               <span className="text-[#EDE7EE]">•</span>
               <span className="font-sans text-xs font-semibold text-[#6E6872] uppercase tracking-wider">
@@ -139,7 +139,7 @@ export function ReportView({ analysis }: ReportViewProps) {
               </span>
             </div>
             <h1 className="font-serif text-3xl sm:text-4xl text-[#25222A] font-semibold tracking-tight">
-              Your LifeBloom Personal Reflection Report
+              Your Ovoid Solution Personal Reflection Report
             </h1>
           </div>
 
@@ -455,7 +455,7 @@ export function ReportView({ analysis }: ReportViewProps) {
             onClick={() => handleLeavePage('/')}
             className="font-sans text-sm font-semibold text-[#6E6872] hover:text-[#25222A] transition-colors cursor-pointer"
           >
-            Return to LifeBloom Home →
+            Return to Ovoid Solution Home →
           </button>
         </div>
       </div>

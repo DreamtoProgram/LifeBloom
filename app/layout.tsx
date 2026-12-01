@@ -35,12 +35,14 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Shivi | Life Coaching & Personal Transformation | Dr. Shivani Koccher Dhand',
-    template: '%s | Shivi',
+    default: 'Ovoid Solution | Life Coaching & Personal Transformation | Dr. Shivani Koccher Dhand',
+    template: '%s | Ovoid Solution',
   },
   description:
-    'Shivi offers personalized life coaching, career guidance, NLP, mindfulness, emotional intelligence, and leadership workshops. Discover clarity, confidence, and purpose with Dr. Shivani Koccher Dhand in Phagwara, Punjab and online globally.',
+    'Ovoid Solution offers personalized life coaching, career guidance, NLP, mindfulness, emotional intelligence, and leadership workshops. Discover clarity, confidence, and purpose with Dr. Shivani Koccher Dhand in Phagwara, Punjab and online globally.',
   keywords: [
+    'Ovoid Solution',
+    'ovoidsolution',
     'life coaching',
     'personal development',
     'career coaching',
@@ -49,14 +51,15 @@ export const metadata: Metadata = {
     'emotional intelligence',
     'leadership development',
     'Dr Shivani Koccher Dhand',
+    'Dr Priyanka Chhibber',
     'life coach Punjab',
     'life coach India',
     'executive coaching',
-    'Shivi coaching',
+    'Ovoid Solution coaching',
   ],
   authors: [{ name: 'Dr. Shivani Koccher Dhand' }],
   creator: 'Dr. Shivani Koccher Dhand',
-  publisher: 'Shivi',
+  publisher: 'Ovoid Solution',
   alternates: {
     canonical: './',
   },
@@ -64,8 +67,8 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     url: SITE_URL,
-    siteName: 'Shivi',
-    title: 'Shivi | Life Coaching & Personal Transformation | Dr. Shivani Koccher Dhand',
+    siteName: 'Ovoid Solution',
+    title: 'Ovoid Solution | Life Coaching & Personal Transformation | Dr. Shivani Koccher Dhand',
     description:
       'Empowering individuals and organizations through personalized life coaching, career guidance, NLP, and mindfulness programs.',
     images: [
@@ -73,14 +76,14 @@ export const metadata: Metadata = {
         url: '/founder.jpg',
         width: 1200,
         height: 630,
-        alt: 'Dr. Shivani Koccher Dhand — Founder & Lead Coach at Shivi',
+        alt: 'Dr. Shivani Koccher Dhand — Founder & Lead Coach at Ovoid Solution',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shivi | Life Coaching & Personal Transformation',
-    description: 'Empower. Transform. Grow. Life coaching, NLP, and personal development with Dr. Shivani Koccher Dhand.',
+    title: 'Ovoid Solution | Life Coaching & Personal Transformation',
+    description: 'Empower. Transform. Grow. Life coaching, NLP, and personal development at Ovoid Solution.',
     images: ['/founder.jpg'],
   },
   icons: {

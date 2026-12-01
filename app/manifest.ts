@@ -2,9 +2,9 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Shivi — Empower. Transform. Grow.',
-    short_name: 'Shivi',
-    description: 'Personalized life coaching, NLP, mindfulness, and leadership development with Dr. Shivani Koccher Dhand.',
+    name: 'Ovoid Solution — Empower. Transform. Grow.',
+    short_name: 'Ovoid Solution',
+    description: 'Personalized life coaching, NLP, mindfulness, and leadership development at Ovoid Solution.',
     start_url: '/',
     display: 'standalone',
     background_color: '#FFFFFF',

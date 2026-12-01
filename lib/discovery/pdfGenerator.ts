@@ -33,12 +33,12 @@ export async function generateReportPDF(analysis: ReportAnalysis): Promise<Blob>
     doc.setTextColor(colorPurpleDark[0], colorPurpleDark[1], colorPurpleDark[2]);
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(11);
-    doc.text('LIFEBLOOM', margin, 10);
+    doc.text('OVOID SOLUTION', margin, 10);
 
     doc.setTextColor(colorTextMuted[0], colorTextMuted[1], colorTextMuted[2]);
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(9);
-    doc.text('Personal Discovery Journey • Reflection Report', margin + 30, 10);
+    doc.text('Personal Discovery Journey • Reflection Report', margin + 36, 10);
 
     doc.setTextColor(colorTextDark[0], colorTextDark[1], colorTextDark[2]);
     doc.setFont('helvetica', 'bold');
@@ -64,7 +64,7 @@ export async function generateReportPDF(analysis: ReportAnalysis): Promise<Blob>
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(8);
     doc.setTextColor(colorTextMuted[0], colorTextMuted[1], colorTextMuted[2]);
-    doc.text('LifeBloom Personal Discovery Assessment • Confidential Coaching Preparation', margin, pageHeight - 7);
+    doc.text('Ovoid Solution Personal Discovery Assessment • Confidential Coaching Preparation', margin, pageHeight - 7);
     doc.text(`Page ${pageNum} of ${totalPages}`, pageWidth - margin - 18, pageHeight - 7);
   };
 
@@ -343,7 +343,7 @@ export async function generateReportPDF(analysis: ReportAnalysis): Promise<Blob>
   doc.setFont('helvetica', 'italic');
   doc.setFontSize(7);
   doc.setTextColor(colorTextMuted[0], colorTextMuted[1], colorTextMuted[2]);
-  doc.text('LifeBloom Coaching Practice • Dr. Shivani Koccher Dhand • All Rights Reserved', margin + 5, y + 19);
+  doc.text('Ovoid Solution Coaching Practice • Dr. Shivani Koccher Dhand • All Rights Reserved', margin + 5, y + 19);
 
   addFooter(3, 3);
 

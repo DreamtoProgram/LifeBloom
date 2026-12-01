@@ -9,12 +9,12 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shivi.sbs';
 export const metadata: Metadata = {
   title: 'Coaching & Development Programs | Life Coaching, NLP & Mindfulness',
   description:
-    'Explore Shivi’s personalized coaching and development programs: Life Coaching, Career Coaching, NLP Transformation, Mindfulness, Emotional Intelligence, and Corporate Workshops.',
+    'Explore Ovoid Solution’s personalized coaching and development programs: Life Coaching, Career Coaching, NLP Transformation, Mindfulness, Emotional Intelligence, and Corporate Workshops.',
   alternates: {
     canonical: `${SITE_URL}/services`,
   },
   openGraph: {
-    title: 'Coaching & Development Programs | Shivi',
+    title: 'Coaching & Development Programs | Ovoid Solution',
     description:
       'Personalized life coaching, career coaching, NLP, and mindfulness programs with Dr. Shivani Koccher Dhand.',
     url: `${SITE_URL}/services`,
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Coaching & Development Programs | Shivi',
-    description: 'Transform your life and career with personalized coaching programs from Shivi.',
+    title: 'Coaching & Development Programs | Ovoid Solution',
+    description: 'Transform your life and career with personalized coaching programs from Ovoid Solution.',
   },
 };
 
@@ -84,7 +84,7 @@ export default function ServicesPage() {
               <span className="text-[#9B70C7] italic">Programs</span>
             </h1>
             <p className="font-sans text-base text-[#6E6872] leading-relaxed">
-              Shivi offers a thoughtfully curated range of coaching and development programs designed to support growth at every stage of life and career.
+              Ovoid Solution offers a thoughtfully curated range of coaching and development programs designed to support growth at every stage of life and career.
             </p>
           </AnimatedSection>
         </Container>

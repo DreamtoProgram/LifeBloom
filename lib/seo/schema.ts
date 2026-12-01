@@ -22,8 +22,9 @@ export function getOrganizationSchema() {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: 'Shivi',
-        description: 'Empower. Transform. Grow. Life coaching, NLP, mindfulness, and personal transformation with Dr. Shivani Koccher Dhand.',
+        name: 'Ovoid Solution',
+        alternateName: ['ovoidsolution', 'Ovoid Solution Coaching'],
+        description: 'Empower. Transform. Grow. Life coaching, NLP, mindfulness, and personal transformation at Ovoid Solution.',
         publisher: {
           '@id': `${SITE_URL}/#organization`,
         },
@@ -32,19 +33,20 @@ export function getOrganizationSchema() {
       {
         '@type': ['ProfessionalService', 'Organization'],
         '@id': `${SITE_URL}/#organization`,
-        name: 'Shivi',
+        name: 'Ovoid Solution',
+        alternateName: 'ovoidsolution',
         url: SITE_URL,
         logo: {
           '@type': 'ImageObject',
           '@id': `${SITE_URL}/#logo`,
           url: `${SITE_URL}/icon.png`,
-          caption: 'Shivi Logo',
+          caption: 'Ovoid Solution Logo',
         },
         image: `${SITE_URL}/founder.jpg`,
         email: 'lifebloom.support@gmail.com',
         telephone: '+91 63771 35420',
         description:
-          'Shivi offers personalized life coaching, career coaching, NLP transformation, mindfulness, emotional intelligence, and leadership workshops founded by Dr. Shivani Koccher Dhand.',
+          'Ovoid Solution offers personalized life coaching, career coaching, NLP transformation, mindfulness, emotional intelligence, and leadership workshops founded by Dr. Shivani Koccher Dhand.',
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Phagwara',
@@ -196,13 +198,13 @@ export function getMentorProfileSchema(mentor: {
             },
             {
               '@type': 'Organization',
-              name: 'Shivi',
+              name: 'Ovoid Solution',
               url: SITE_URL,
             },
           ]
         : {
             '@type': 'Organization',
-            name: 'Shivi',
+            name: 'Ovoid Solution',
             url: SITE_URL,
           },
     },
@@ -216,7 +218,7 @@ export function getMentorsListSchema(mentorsList: { name: string; slug: string; 
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Expert Mentors at Shivi',
+    name: 'Expert Mentors at Ovoid Solution',
     description: 'Explore experienced mentors and book 1-on-1 personalized guidance appointments.',
     numberOfItems: mentorsList.length,
     itemListElement: mentorsList.map((m, index) => ({
@@ -267,7 +269,7 @@ export function getServiceSchema(service: {
     url: `${SITE_URL}/services/${service.slug}`,
     provider: {
       '@type': 'ProfessionalService',
-      name: 'Shivi',
+      name: 'Ovoid Solution',
       url: SITE_URL,
     },
     areaServed: {
@@ -324,7 +326,7 @@ export function getArticleSchema(insight: {
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Shivi',
+      name: 'Ovoid Solution',
       url: SITE_URL,
       logo: {
         '@type': 'ImageObject',

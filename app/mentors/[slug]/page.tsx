@@ -20,11 +20,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const mentor = getMentorBySlug(slug);
-  if (!mentor) return { title: 'Mentor Profile Not Found | Shivi' };
+  if (!mentor) return { title: 'Mentor Profile Not Found | Ovoid Solution' };
 
   const pageUrl = `${SITE_URL}/mentors/${mentor.slug}`;
   const title = `${mentor.name} — ${mentor.title}`;
-  const description = `${mentor.shortBio} Book a dedicated 1-on-1 mentorship appointment with ${mentor.name} at Shivi.`;
+  const description = `${mentor.shortBio} Book a dedicated 1-on-1 mentorship appointment with ${mentor.name} at Ovoid Solution.`;
 
   const isPriyanka = mentor.slug === 'dr-priyanka-chhibber';
   const keywords = isPriyanka
@@ -38,7 +38,7 @@ export async function generateMetadata({
         'HR leadership mentorship India',
         'Organizational Behavior expert Ludhiana',
         'Book appointment Dr Priyanka Chhibber',
-        'Shivi mentor',
+        'Ovoid Solution mentor',
       ]
     : [
         'Dr Shivani Koccher Dhand',
@@ -49,7 +49,7 @@ export async function generateMetadata({
         'Human Capital Expert India',
         'Emotional Intelligence Coach',
         'Book appointment Dr Shivani',
-        'Shivi founder',
+        'Ovoid Solution founder',
       ];
 
   return {
@@ -413,7 +413,7 @@ export default async function MentorDetailPage({
               <span>← Return to All Mentors &amp; Contact</span>
             </Link>
             <p className="font-sans text-xs text-[#6E6872]">
-              Shivi Life Coaching &bull; Phagwara, Punjab, India &bull; lifebloom.support@gmail.com
+              Ovoid Solution Life Coaching &bull; Phagwara, Punjab, India &bull; lifebloom.support@gmail.com
             </p>
           </div>
         </Container>

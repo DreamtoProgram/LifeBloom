@@ -4,13 +4,13 @@ import { Container } from '@/components/ui';
 export const metadata: Metadata = {
   title: 'Refund & Cancellation Policy',
   description:
-    'Learn about the cancellation, rescheduling, and refund terms for coaching programs, workshops, and consultations at Shivi.',
+    'Learn about the cancellation, rescheduling, and refund terms for coaching programs, workshops, and consultations at Ovoid Solution.',
   alternates: {
     canonical: 'https://www.shivi.sbs/refund-policy',
   },
   openGraph: {
-    title: 'Refund & Cancellation Policy | Shivi',
-    description: 'Clear information regarding booking cancellations, rescheduling, and refunds at Shivi.',
+    title: 'Refund & Cancellation Policy | Ovoid Solution',
+    description: 'Clear information regarding booking cancellations, rescheduling, and refunds at Ovoid Solution.',
     url: 'https://www.shivi.sbs/refund-policy',
   },
 };

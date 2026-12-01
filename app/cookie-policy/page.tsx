@@ -4,13 +4,13 @@ import { Container } from '@/components/ui';
 export const metadata: Metadata = {
   title: 'Cookie Policy',
   description:
-    'Information on how Shivi uses cookies and browser storage to maintain website security, preferences, and performance.',
+    'Information on how Ovoid Solution uses cookies and browser storage to maintain website security, preferences, and performance.',
   alternates: {
     canonical: 'https://www.shivi.sbs/cookie-policy',
   },
   openGraph: {
-    title: 'Cookie Policy | Shivi',
-    description: 'Learn about cookies and local storage used across the Shivi coaching platform.',
+    title: 'Cookie Policy | Ovoid Solution',
+    description: 'Learn about cookies and local storage used across the Ovoid Solution coaching platform.',
     url: 'https://www.shivi.sbs/cookie-policy',
   },
 };
@@ -42,7 +42,7 @@ export default function CookiePolicyPage() {
           </section>
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold text-[#25222A] mb-3">2. How Shivi Uses Cookies &amp; Local Storage</h2>
+            <h2 className="font-serif text-2xl font-semibold text-[#25222A] mb-3">2. How Ovoid Solution Uses Cookies &amp; Local Storage</h2>
             <p>We believe in privacy-conscious web design. We use minimal digital storage exclusively for essential and functional purposes:</p>
             <ul className="list-disc pl-5 space-y-2 mt-2">
               <li><strong>Essential Functional Cookies:</strong> Necessary for core website navigation, contact form security, and layout responsiveness.</li>

@@ -14,7 +14,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const insight = getInsightBySlug(slug);
-  if (!insight) return { title: 'Article Not Found | Shivi' };
+  if (!insight) return { title: 'Article Not Found | Ovoid Solution' };
 
   const pageUrl = `${SITE_URL}/insights/${slug}`;
   const imageUrl = insight.coverImage ? `${SITE_URL}${insight.coverImage}` : `${SITE_URL}/founder.jpg`;

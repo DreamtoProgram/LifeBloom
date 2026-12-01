@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'About Dr. Shivani Koccher Dhand | Life Coach & NLP Practitioner',
     description:
-      'Learn about Dr. Shivani Koccher Dhand, Founder & Lead Coach at Shivi. Certified NLP Practitioner, HR & Human Capital Expert with 15+ years empowering human potential.',
+      'Learn about Dr. Shivani Koccher Dhand, Founder & Lead Coach at Ovoid Solution. Certified NLP Practitioner, HR & Human Capital Expert with 15+ years empowering human potential.',
     url: `${SITE_URL}/about`,
     type: 'profile',
     images: [
@@ -24,13 +24,13 @@ export const metadata: Metadata = {
         url: '/about-founder.jpg',
         width: 1200,
         height: 630,
-        alt: 'Dr. Shivani Koccher Dhand — Founder of Shivi',
+        alt: 'Dr. Shivani Koccher Dhand — Founder of Ovoid Solution',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Dr. Shivani Koccher Dhand | Shivi',
+    title: 'About Dr. Shivani Koccher Dhand | Ovoid Solution',
     description: 'Life Coach, NLP Practitioner, HR & Human Capital Expert with 15+ years experience.',
     images: ['/about-founder.jpg'],
   },
@@ -70,7 +70,7 @@ export default function AboutPage() {
               <div className="relative z-10 rounded-3xl overflow-hidden aspect-[4/5] shadow-xl shadow-[rgba(74,52,80,0.12)] border border-[#EDE7EE] transition-transform duration-700 hover:scale-[1.01] bg-white">
                 <Image
                   src="/about-founder.jpg"
-                  alt="Dr. Shivani Koccher Dhand — Life Coach and Founder of Shivi"
+                  alt="Dr. Shivani Koccher Dhand — Life Coach and Founder of Ovoid Solution"
                   fill
                   className="object-cover object-top transition-transform duration-700 hover:scale-105"
                   priority
@@ -95,13 +95,13 @@ export default function AboutPage() {
               <LavenderDivider className="mb-6" />
               <div className="space-y-4 text-[#6E6872] font-sans text-base leading-relaxed mb-8">
                 <p>
-                  Dr. Shivani Koccher Dhand is the founder of Shivi and a dedicated Life Coach, NLP Practitioner, HR & Human Capital Expert, and Educator based in Phagwara, India.
+                  Dr. Shivani Koccher Dhand is the founder of Ovoid Solution and a dedicated Life Coach, NLP Practitioner, HR & Human Capital Expert, and Educator based in Phagwara, India.
                 </p>
                 <p>
                   With over 15 years of experience across education, human capital development and personal coaching, Dr. Shivani brings a deeply human, practical and evidence-informed approach to her work.
                 </p>
                 <p>
-                  She founded Shivi with a clear mission: to help individuals and organizations unlock their potential, overcome challenges, and create lives and cultures of greater clarity, confidence and purpose.
+                  She founded Ovoid Solution with a clear mission: to help individuals and organizations unlock their potential, overcome challenges, and create lives and cultures of greater clarity, confidence and purpose.
                 </p>
               </div>
 
@@ -160,14 +160,14 @@ export default function AboutPage() {
                 She integrates principles from NLP, emotional intelligence development, mindfulness and human capital theory to create a holistic, personalized approach for each client.
               </p>
               <p>
-                Shivi's coaching is a collaborative, forward-focused process — not a prescription, but a partnership. Dr. Shivani works alongside her clients to help them clarify what truly matters, identify what stands in the way, and take consistent, courageous steps towards the life they want to create.
+                Ovoid Solution&apos;s coaching is a collaborative, forward-focused process — not a prescription, but a partnership. Dr. Shivani works alongside her clients to help them clarify what truly matters, identify what stands in the way, and take consistent, courageous steps towards the life they want to create.
               </p>
             </div>
           </AnimatedSection>
         </Container>
       </section>
 
-      {/* Why Shivi */}
+      {/* Why Ovoid Solution */}
       <section
         className="py-24 relative overflow-hidden"
         style={{ background: 'linear-gradient(135deg, #FBE8F0 0%, #EEE7FA 100%)' }}
@@ -182,10 +182,10 @@ export default function AboutPage() {
             <AnimatedSection direction="up" delay={50} className="md:col-span-1">
               <div className="flex items-center gap-3 mb-4">
                 <div className="h-[1px] w-8 bg-[#C9A5E8]" aria-hidden="true" />
-                <p className="font-sans text-xs font-semibold tracking-[0.2em] text-[#9B70C7] uppercase">Why Shivi</p>
+                <p className="font-sans text-xs font-semibold tracking-[0.2em] text-[#9B70C7] uppercase">Why Ovoid Solution</p>
               </div>
               <h2 className="font-serif text-3xl md:text-4xl font-semibold text-[#25222A] leading-[1.2]">
-                What Makes Shivi Different
+                What Makes Ovoid Solution Different
               </h2>
             </AnimatedSection>
 

@@ -16,7 +16,7 @@ const INITIAL_MESSAGES: Message[] = [
   {
     id: 'welcome-1',
     sender: 'assistant',
-    text: "Hello! 👋 I'm Shivi, your personal AI coaching assistant.",
+    text: "Hello! 👋 Welcome to Ovoid Solution, your personal AI coaching assistant.",
     timestamp: 'Just now',
   },
   {
@@ -28,10 +28,10 @@ const INITIAL_MESSAGES: Message[] = [
 ];
 
 const SUGGESTED_TOPICS = [
-  { label: '👥 Meet Our Mentors', query: 'Tell me about the mentors available at Shivi' },
+  { label: '👥 Meet Our Mentors', query: 'Tell me about the mentors available at Ovoid Solution' },
   { label: '💼 Dr. Priyanka Chhibber', query: 'Tell me about Dr. Priyanka Chhibber and HR mentorship' },
   { label: '🌿 Life Coaching', query: 'Tell me about Life Coaching with Dr. Shivani' },
-  { label: '🧠 NLP Sessions', query: 'How does NLP coaching work at Shivi?' },
+  { label: '🧠 NLP Sessions', query: 'How does NLP coaching work at Ovoid Solution?' },
   { label: '📅 Book Appointment', query: 'How can I book an appointment with a mentor?' },
 ];
 
@@ -112,7 +112,7 @@ export function ChatbotWidget() {
       const fallbackMsg: Message = {
         id: `bot-${Date.now()}`,
         sender: 'assistant',
-        text: "I'm here to guide you through Shivi's life coaching, NLP, and mindfulness programs with Dr. Shivani Koccher Dhand! You can also book a discovery call directly on our Contact page.",
+        text: "I'm here to guide you through Ovoid Solution's life coaching, NLP, and mindfulness programs with Dr. Shivani Koccher Dhand! You can also book a discovery call directly on our Contact page.",
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         links: [
           { label: 'Explore Services', href: '/services' },
@@ -137,13 +137,13 @@ export function ChatbotWidget() {
       {/* Floating Greeting Pill (Desktop/Tablet) */}
       {showGreeting && !isOpen && (
         <aside
-          aria-label="Shivi Assistant message"
+          aria-label="Ovoid Solution Assistant message"
           className="fixed bottom-[96px] right-[24px] z-50 hidden sm:flex items-center gap-3 bg-white/95 backdrop-blur-md py-2.5 px-4 rounded-2xl shadow-xl shadow-[#4A3450]/10 border border-[#EDE7EE] text-[#25222A] transition-all duration-300 max-w-xs animate-fade-in-up"
         >
           <div className="relative w-7 h-7 shrink-0 rounded-full overflow-hidden">
             <Image
               src="/chatbot-icon.png"
-              alt="Shivi — Shivi Assistant"
+              alt="Ovoid Solution Assistant"
               fill
               sizes="28px"
               className="object-contain"
@@ -151,11 +151,11 @@ export function ChatbotWidget() {
           </div>
           <div className="text-left flex-1 min-w-0">
             <p className="font-sans text-xs font-semibold text-[#25222A] leading-tight flex items-center gap-1.5">
-              <span>Shivi</span>
+              <span>Ovoid Solution</span>
               <span className="text-[10px] font-normal text-[#9B70C7] bg-[#EEE7FA] px-1.5 py-0.2 rounded-full">AI</span>
             </p>
             <p className="font-sans text-[11px] text-[#6E6872] leading-tight mt-0.5 truncate">
-              Need guidance? Ask Shivi anything!
+              Need guidance? Ask us anything!
             </p>
           </div>
           <button
@@ -173,7 +173,7 @@ export function ChatbotWidget() {
         <div
           role="dialog"
           aria-modal="false"
-          aria-label="Shivi — Shivi AI Chat Assistant"
+          aria-label="Ovoid Solution AI Chat Assistant"
           className="fixed z-50 bg-white border border-[#EDE7EE] rounded-[24px] shadow-2xl flex flex-col overflow-hidden animate-fade-in-up
             right-[10px] left-[10px] sm:left-auto sm:right-[24px] bottom-[84px] sm:bottom-[108px]
             w-auto sm:w-[390px] md:w-[410px]
@@ -188,7 +188,7 @@ export function ChatbotWidget() {
               <div className="relative w-10 h-10 shrink-0">
                 <Image
                   src="/chatbot-icon.png"
-                  alt="Shivi — Shivi Assistant Icon"
+                  alt="Ovoid Solution Assistant Icon"
                   fill
                   sizes="40px"
                   className="object-contain"
@@ -220,21 +220,21 @@ export function ChatbotWidget() {
               <div>
                 <div className="flex items-center gap-1.5">
                   <h3 className="font-serif text-base font-semibold text-[#25222A] leading-tight">
-                    Shivi
+                    Ovoid Solution
                   </h3>
                   <span className="text-[10px] font-sans font-semibold text-[#9B70C7] bg-[#EEE7FA] px-1.5 py-0.5 rounded-full">
                     AI Assistant
                   </span>
                 </div>
                 <p className="font-sans text-xs text-[#6E6872] leading-tight mt-0.5">
-                  Shivi • Here to help you grow
+                  Empower. Transform. Grow.
                 </p>
               </div>
             </div>
             <button
               onClick={() => setIsOpen(false)}
               className="w-8 h-8 rounded-full flex items-center justify-center text-[#6E6872] hover:text-[#25222A] hover:bg-[#EEE7FA] transition-colors duration-200"
-              aria-label="Close Shivi Assistant"
+              aria-label="Close Ovoid Solution Assistant"
             >
               <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -326,10 +326,10 @@ export function ChatbotWidget() {
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
                 onKeyDown={handleKeyDown}
-                placeholder="Ask Shivi anything..."
+                placeholder="Ask Ovoid Solution anything..."
                 className="flex-1 bg-transparent py-2 px-1 text-base sm:text-sm text-[#25222A] placeholder:text-[#6E6872]/60 border-none outline-none focus:outline-none focus-visible:outline-none focus:ring-0 focus-visible:ring-0 shadow-none font-sans"
                 style={{ outline: 'none', boxShadow: 'none' }}
-                aria-label="Type your message to Shivi"
+                aria-label="Type your message to Ovoid Solution"
               />
               <button
                 type="submit"
@@ -359,13 +359,13 @@ export function ChatbotWidget() {
         style={{
           filter: 'drop-shadow(0 10px 24px rgba(155, 112, 199, 0.28)) drop-shadow(0 2px 6px rgba(74, 52, 80, 0.12))',
         }}
-        aria-label={isOpen ? 'Close Shivi Assistant' : 'Chat with Shivi'}
+        aria-label={isOpen ? 'Close Ovoid Solution Assistant' : 'Chat with Ovoid Solution'}
         aria-expanded={isOpen}
       >
         <div className="relative w-full h-full">
           <Image
             src="/chatbot-icon.png"
-            alt="Shivi — Shivi AI Assistant"
+            alt="Ovoid Solution AI Assistant"
             fill
             sizes="(max-width: 640px) 62px, 72px"
             className="object-contain pointer-events-none"

@@ -79,12 +79,14 @@ export function Navbar() {
           <Link
             href="/"
             className="flex items-center gap-2.5 shrink-0"
-            aria-label="Shivi — Home"
+            aria-label="Ovoid Solution — Home"
           >
             <LogoMark />
             <div>
-              <div className="font-serif text-xl font-semibold leading-none tracking-tight text-[#25222A]">Shivi</div>
-              <div className="text-[10px] font-sans text-[#6E6872] tracking-[0.12em] uppercase leading-none mt-0.5">
+              <div className="font-serif text-lg sm:text-xl font-semibold leading-none tracking-tight text-[#25222A]">
+                Ovoid Solution
+              </div>
+              <div className="text-[9px] sm:text-[10px] font-sans text-[#6E6872] tracking-[0.12em] uppercase leading-none mt-0.5">
                 Empower. Transform. Grow.
               </div>
             </div>
@@ -194,7 +196,7 @@ export function Navbar() {
             <div className="flex items-center justify-between px-5 py-4 border-b border-[#EDE7EE] bg-[#FCF8FB]">
               <div className="flex items-center gap-2">
                 <LogoMark size="sm" />
-                <span className="font-serif text-lg font-semibold text-[#25222A]">Shivi</span>
+                <span className="font-serif text-lg font-semibold text-[#25222A]">Ovoid Solution</span>
               </div>
               <button
                 onClick={() => setMobileOpen(false)}
@@ -292,13 +294,19 @@ export function Navbar() {
 // ============================================================
 
 function LogoMark({ size = 'md' }: { size?: 'sm' | 'md' }) {
-  const s = size === 'sm' ? 28 : 36;
+  const s = size === 'sm' ? 30 : 38;
   return (
-    <svg width={s} height={s} viewBox="0 0 40 40" fill="none" aria-hidden="true">
-      <circle cx="20" cy="20" r="19" stroke="#C9A5E8" strokeWidth="1.5" />
-      <path d="M20 32c0 0-10-8-10-16a10 10 0 0 1 20 0c0 8-10 16-10 16z" fill="#9B70C7" opacity="0.15" />
-      <path d="M20 10 C14 16, 12 22, 20 30 C28 22, 26 16, 20 10z" fill="#9B70C7" />
-      <path d="M13 17 Q20 12, 27 17" stroke="#E99AB8" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+    <svg width={s} height={s} viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <circle cx="32" cy="32" r="30" fill="#FCF8FB" stroke="#C9A5E8" strokeWidth="2.2" />
+      <path d="M30.5 46.5 C21 47.5, 13.5 43.5, 11.5 36.5 C18 36.5, 24.5 40, 30.5 46.5 Z" fill="#F7C2D7" stroke="#9B70C7" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M33.5 46.5 C43 47.5, 50.5 43.5, 52.5 36.5 C46 36.5, 39.5 40, 33.5 46.5 Z" fill="#F7C2D7" stroke="#9B70C7" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M30.5 46 C19.5 43, 13 34.5, 14 25 C21 27, 26 35, 30.5 46 Z" fill="#DFC7F4" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M33.5 46 C44.5 43, 51 34.5, 50 25 C43 27, 38 35, 33.5 46 Z" fill="#DFC7F4" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M31 45.5 C21.5 39, 19.5 27.5, 23 18 C27.5 23, 29.5 33.5, 31 45.5 Z" fill="#C9A5E8" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M33 45.5 C42.5 39, 44.5 27.5, 41 18 C36.5 23, 34.5 33.5, 33 45.5 Z" fill="#C9A5E8" stroke="#7B3E98" strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M32 46 C24.5 37, 24.5 23.5, 32 13.5 C39.5 23.5, 39.5 37, 32 46 Z" fill="#9B70C7" stroke="#6E3587" strokeWidth="1.25" strokeLinejoin="round" />
+      <path d="M32 18.5 C30 26, 30 35, 32 42.5" stroke="#FFFFFF" strokeWidth="1.2" strokeLinecap="round" opacity="0.6" />
+      <path d="M21 49.5 Q32 52.5, 43 49.5" stroke="#E99AB8" strokeWidth="2.2" strokeLinecap="round" fill="none" />
     </svg>
   );
 }
