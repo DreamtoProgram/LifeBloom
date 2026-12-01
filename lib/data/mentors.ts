@@ -20,51 +20,6 @@ export interface Mentor {
 
 export const mentors: Mentor[] = [
   {
-    id: 'dr-shivani-koccher-dhand',
-    slug: 'dr-shivani-koccher-dhand',
-    name: 'Dr. Shivani Koccher Dhand',
-    title: 'Founder, Lead Life Coach & Master NLP Practitioner',
-    location: 'Phagwara, Punjab, India',
-    experience: '15+ Years Experience',
-    image: '/coach-portrait.jpg',
-    mentorshipFocus: 'Life Transformation, Master NLP & Human Capital Growth',
-    isFounder: true,
-    shortBio:
-      'Founder and Lead Coach at Shivi specializing in deep personal transformation, certified Neuro-Linguistic Programming (NLP), emotional intelligence, and human capital growth.',
-    fullBio: [
-      'Dr. Shivani Koccher Dhand is the founder of Shivi and a dedicated Life Coach, certified NLP Practitioner, HR & Human Capital Expert, and Educator based in Phagwara, Punjab.',
-      'With over 15 years of rich experience across education, human capital development, and personal coaching, Dr. Shivani brings a deeply human, practical, and evidence-informed approach to individual and organizational growth.',
-      'She founded Shivi with a clear mission: to help individuals and teams unlock their highest human potential, overcome limiting beliefs, and create lives and workplace cultures of greater clarity, confidence, and purpose.',
-    ],
-    expertise: [
-      'Life Coaching & Transformation',
-      'Neuro-Linguistic Programming (NLP)',
-      'Emotional Intelligence Development',
-      'Human Capital & Leadership Growth',
-      'Mindset & Resilience Coaching',
-    ],
-    credentials: [
-      'Founder & Lead Life Coach at Shivi',
-      'Certified Master NLP Practitioner',
-      'HR & Human Capital Expert | 15+ Years Experience',
-      'Educator & Keynote Speaker on Human Potential',
-      'Phagwara, Punjab, India',
-    ],
-    philosophy:
-      'Lasting transformation begins from within. By combining compassionate inquiry, deep self-awareness, and proven NLP methodologies, we replace limiting patterns with purposeful, courageous action.',
-    whoCanBenefit: [
-      'Individuals seeking clarity, confidence, and direction during major life transitions',
-      'Working professionals aspiring to break through career plateaus and self-doubt',
-      'Leaders looking to elevate their emotional intelligence and interpersonal impact',
-      'Anyone ready to discover purpose and design an authentic, fulfilling life',
-    ],
-    sessionFormats: [
-      '1-on-1 Virtual Coaching (Global Online via Video)',
-      'In-Person Consultations (Phagwara, Punjab)',
-      'Comprehensive Discovery & Transformation Programs',
-    ],
-  },
-  {
     id: 'dr-priyanka-chhibber',
     slug: 'dr-priyanka-chhibber',
     name: 'Dr. Priyanka Chhibber',
@@ -108,6 +63,51 @@ export const mentors: Mentor[] = [
       '1-on-1 Strategic HR & Leadership Mentorship (Online Video)',
       'Career Development & Executive Advisory Consultation',
       'Academic & Organizational Guidance Sessions',
+    ],
+  },
+  {
+    id: 'dr-shivani-koccher-dhand',
+    slug: 'dr-shivani-koccher-dhand',
+    name: 'Dr. Shivani Koccher Dhand',
+    title: 'Founder, Lead Life Coach & Master NLP Practitioner',
+    location: 'Phagwara, Punjab, India',
+    experience: '15+ Years Experience',
+    image: '/coach-portrait.jpg',
+    mentorshipFocus: 'Life Transformation, Master NLP & Human Capital Growth',
+    isFounder: true,
+    shortBio:
+      'Founder and Lead Coach at Shivi specializing in deep personal transformation, certified Neuro-Linguistic Programming (NLP), emotional intelligence, and human capital growth.',
+    fullBio: [
+      'Dr. Shivani Koccher Dhand is the founder of Shivi and a dedicated Life Coach, certified NLP Practitioner, HR & Human Capital Expert, and Educator based in Phagwara, Punjab.',
+      'With over 15 years of rich experience across education, human capital development, and personal coaching, Dr. Shivani brings a deeply human, practical, and evidence-informed approach to individual and organizational growth.',
+      'She founded Shivi with a clear mission: to help individuals and teams unlock their highest human potential, overcome limiting beliefs, and create lives and workplace cultures of greater clarity, confidence, and purpose.',
+    ],
+    expertise: [
+      'Life Coaching & Transformation',
+      'Neuro-Linguistic Programming (NLP)',
+      'Emotional Intelligence Development',
+      'Human Capital & Leadership Growth',
+      'Mindset & Resilience Coaching',
+    ],
+    credentials: [
+      'Founder & Lead Life Coach at Shivi',
+      'Certified Master NLP Practitioner',
+      'HR & Human Capital Expert | 15+ Years Experience',
+      'Educator & Keynote Speaker on Human Potential',
+      'Phagwara, Punjab, India',
+    ],
+    philosophy:
+      'Lasting transformation begins from within. By combining compassionate inquiry, deep self-awareness, and proven NLP methodologies, we replace limiting patterns with purposeful, courageous action.',
+    whoCanBenefit: [
+      'Individuals seeking clarity, confidence, and direction during major life transitions',
+      'Working professionals aspiring to break through career plateaus and self-doubt',
+      'Leaders looking to elevate their emotional intelligence and interpersonal impact',
+      'Anyone ready to discover purpose and design an authentic, fulfilling life',
+    ],
+    sessionFormats: [
+      '1-on-1 Virtual Coaching (Global Online via Video)',
+      'In-Person Consultations (Phagwara, Punjab)',
+      'Comprehensive Discovery & Transformation Programs',
     ],
   },
 ];
