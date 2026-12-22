@@ -42,11 +42,11 @@ export function getOrganizationSchema() {
           url: `${SITE_URL}/icon.png`,
           caption: 'Ovoid Solution Logo',
         },
-        image: `${SITE_URL}/founder.jpg`,
+        image: `${SITE_URL}/priyanka-chhibber.jpg`,
         email: 'lifebloom.support@gmail.com',
         telephone: '+91 63771 35420',
         description:
-          'Ovoid Solution offers personalized life coaching, career coaching, NLP transformation, mindfulness, emotional intelligence, and leadership workshops founded by Dr. Shivani Koccher Dhand.',
+          'Ovoid Solution offers strategic HR mentorship, personalized life coaching, career coaching, NLP transformation, mindfulness, emotional intelligence, and leadership workshops with Dr. Priyanka Chhibber and Dr. Shivani Koccher Dhand.',
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Phagwara',
@@ -58,10 +58,10 @@ export function getOrganizationSchema() {
         },
         employee: [
           {
-            '@id': `${SITE_URL}/#founder`,
+            '@id': `${SITE_URL}/#mentor-priyanka`,
           },
           {
-            '@id': `${SITE_URL}/#mentor-priyanka`,
+            '@id': `${SITE_URL}/#founder`,
           },
         ],
         areaServed: [

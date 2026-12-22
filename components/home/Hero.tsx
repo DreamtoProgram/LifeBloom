@@ -66,7 +66,7 @@ export function Hero() {
                   <span className="block text-[#25222A]">Empower.</span>
                   <span className="block text-[#C9A5E8]">Transform.</span>
                   <span className="block text-[#E99AB8]">Grow.</span>
-                  <span className="sr-only"> — Life Coaching, NLP &amp; Personal Transformation with Dr. Shivani Koccher Dhand in Phagwara, Punjab</span>
+                  <span className="sr-only"> — Strategic HR Mentorship, Life Coaching, NLP &amp; Personal Transformation with Dr. Priyanka Chhibber and Dr. Shivani Koccher Dhand in Punjab</span>
                 </h1>
               </AnimatedSection>
 
@@ -154,8 +154,8 @@ export function Hero() {
                   {/* Portrait image with subtle elevation */}
                   <div className="relative rounded-[1.75rem] sm:rounded-[2rem] overflow-hidden aspect-[4/5] shadow-xl shadow-[rgba(74,52,80,0.12)] border border-[#EDE7EE] transition-transform duration-700 hover:scale-[1.01]">
                     <Image
-                      src="/founder.jpg"
-                      alt="Dr. Shivani Koccher Dhand — Life Coach, NLP Practitioner, and Founder of Ovoid Solution"
+                      src="/priyanka-chhibber.jpg"
+                      alt="Dr. Priyanka Chhibber — Professor, COD Human Resource Management & SHRM Certified Mentor at Ovoid Solution"
                       fill
                       className="object-cover object-top transition-transform duration-700 hover:scale-105"
                       priority
@@ -171,19 +171,19 @@ export function Hero() {
 
                 {/* Profile card — Crisp, high contrast, pure white background */}
                 <div
-                  className="mt-4 md:mt-0 md:absolute md:top-6 md:-right-8 bg-white text-[#25222A] rounded-2xl p-5 shadow-xl md:shadow-2xl md:max-w-[210px] z-10 border border-[#EDE7EE] transition-all duration-300 md:hover:-translate-y-1"
+                  className="mt-4 md:mt-0 md:absolute md:top-6 md:-right-10 bg-white text-[#25222A] rounded-2xl p-5 shadow-xl md:shadow-2xl md:max-w-[220px] z-10 border border-[#EDE7EE] transition-all duration-300 md:hover:-translate-y-1"
                   style={{ boxShadow: '0 10px 30px rgba(74, 52, 80, 0.12)' }}
                 >
                   <p className="font-serif text-xs font-semibold italic text-[#865CB5] mb-1 tracking-wide">Meet</p>
                   <div className="font-serif text-base sm:text-lg font-bold leading-tight mb-3 text-[#25222A]">
-                    Dr. Shivani<br />Dhand Koccher
+                    Dr. Priyanka<br />Chhibber
                   </div>
                   <ul className="space-y-1.5">
                     {[
-                      'Life Coach',
-                      'NLP Practitioner',
-                      'HR & Human Capital Expert',
-                      'Educator | 15+ Years Experience',
+                      'Professor, Human Resource Management',
+                      'COD HRM — Lovely Professional University',
+                      'SHRM Certified Professional',
+                      'Educator & Mentor | 15+ Years Experience',
                     ].map((item) => (
                       <li key={item} className="flex items-start gap-2">
                         <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-[#9B70C7]" aria-hidden="true" />
@@ -193,8 +193,8 @@ export function Hero() {
                   </ul>
                   {/* Accent bottom */}
                   <div className="mt-3 pt-3 border-t border-[#EDE7EE] flex items-center justify-between">
-                    <p className="font-serif text-sm font-semibold italic text-[#865CB5]">Dr. Shivani</p>
-                    <span className="font-sans text-[10px] font-bold text-[#6E6872] uppercase tracking-widest md:hidden">Founder</span>
+                    <p className="font-serif text-sm font-semibold italic text-[#865CB5]">Dr. Priyanka</p>
+                    <span className="font-sans text-[10px] font-bold text-[#6E6872] uppercase tracking-widest md:hidden">Lead Mentor</span>
                   </div>
                 </div>
 

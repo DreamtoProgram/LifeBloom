@@ -12,24 +12,33 @@ import { FinalCTA } from '@/components/home/FinalCTA';
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shivi.sbs';
 
 export const metadata: Metadata = {
-  title: 'Ovoid Solution | Life Coaching & Personal Transformation | Dr. Shivani Koccher Dhand',
+  title: 'Ovoid Solution | Strategic HR Mentorship & Life Coaching | Dr. Priyanka Chhibber',
   description:
-    'Ovoid Solution offers personalized life coaching, career guidance, NLP, mindfulness, and corporate development programs. Discover clarity, confidence, and purpose with Dr. Shivani Koccher Dhand — Life Coach & NLP Practitioner based in Phagwara, Punjab, India.',
+    'Ovoid Solution offers strategic HR mentorship, personalized life coaching, career guidance, NLP, mindfulness, and corporate development programs with Dr. Priyanka Chhibber (Professor & COD HRM at LPU, SHRM Certified) and Dr. Shivani Koccher Dhand.',
   alternates: {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: 'Ovoid Solution | Life Coaching & Personal Transformation',
+    title: 'Ovoid Solution | Strategic HR Mentorship & Life Coaching',
     description:
-      'Empower. Transform. Grow. Personalized life coaching, NLP, mindfulness, and leadership development programs at Ovoid Solution.',
+      'Empower. Transform. Grow. Strategic HR mentorship, life coaching, NLP, and leadership development programs led by Dr. Priyanka Chhibber and Dr. Shivani Koccher Dhand at Ovoid Solution.',
     url: SITE_URL,
     type: 'website',
+    images: [
+      {
+        url: '/priyanka-chhibber.jpg',
+        width: 1079,
+        height: 1457,
+        alt: 'Dr. Priyanka Chhibber — Professor, COD Human Resource Management & SHRM Certified Mentor at Ovoid Solution',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ovoid Solution | Life Coaching & Personal Transformation',
+    title: 'Ovoid Solution | Strategic HR Mentorship & Life Coaching',
     description:
-      'Discover clarity, build confidence, and find purpose with personalized coaching and development programs at Ovoid Solution.',
+      'Discover clarity, build confidence, and find purpose with Dr. Priyanka Chhibber and Dr. Shivani Koccher Dhand at Ovoid Solution.',
+    images: ['/priyanka-chhibber.jpg'],
   },
 };
 

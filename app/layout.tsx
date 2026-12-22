@@ -35,14 +35,18 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Ovoid Solution | Life Coaching & Personal Transformation | Dr. Shivani Koccher Dhand',
+    default: 'Ovoid Solution | Strategic HR Mentorship & Life Coaching | Dr. Priyanka Chhibber',
     template: '%s | Ovoid Solution',
   },
   description:
-    'Ovoid Solution offers personalized life coaching, career guidance, NLP, mindfulness, emotional intelligence, and leadership workshops. Discover clarity, confidence, and purpose with Dr. Shivani Koccher Dhand in Phagwara, Punjab and online globally.',
+    'Ovoid Solution offers strategic HR mentorship, personalized life coaching, career guidance, NLP, mindfulness, emotional intelligence, and leadership workshops with Dr. Priyanka Chhibber (Professor & COD HRM at LPU, SHRM Certified) and Dr. Shivani Koccher Dhand.',
   keywords: [
     'Ovoid Solution',
     'ovoidsolution',
+    'Dr Priyanka Chhibber',
+    'Dr Shivani Koccher Dhand',
+    'SHRM certified HR mentor',
+    'Human Resource Management mentor',
     'life coaching',
     'personal development',
     'career coaching',
@@ -50,15 +54,13 @@ export const metadata: Metadata = {
     'mindfulness',
     'emotional intelligence',
     'leadership development',
-    'Dr Shivani Koccher Dhand',
-    'Dr Priyanka Chhibber',
     'life coach Punjab',
     'life coach India',
     'executive coaching',
     'Ovoid Solution coaching',
   ],
-  authors: [{ name: 'Dr. Shivani Koccher Dhand' }],
-  creator: 'Dr. Shivani Koccher Dhand',
+  authors: [{ name: 'Dr. Priyanka Chhibber' }, { name: 'Dr. Shivani Koccher Dhand' }],
+  creator: 'Ovoid Solution',
   publisher: 'Ovoid Solution',
   alternates: {
     canonical: './',
@@ -68,23 +70,23 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: SITE_URL,
     siteName: 'Ovoid Solution',
-    title: 'Ovoid Solution | Life Coaching & Personal Transformation | Dr. Shivani Koccher Dhand',
+    title: 'Ovoid Solution | Strategic HR Mentorship & Life Coaching | Dr. Priyanka Chhibber',
     description:
-      'Empowering individuals and organizations through personalized life coaching, career guidance, NLP, and mindfulness programs.',
+      'Empowering individuals and organizations through strategic HR mentorship, personalized life coaching, career guidance, NLP, and mindfulness programs.',
     images: [
       {
-        url: '/founder.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Dr. Shivani Koccher Dhand — Founder & Lead Coach at Ovoid Solution',
+        url: '/priyanka-chhibber.jpg',
+        width: 1079,
+        height: 1457,
+        alt: 'Dr. Priyanka Chhibber — Professor, COD Human Resource Management & SHRM Certified Mentor at Ovoid Solution',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ovoid Solution | Life Coaching & Personal Transformation',
-    description: 'Empower. Transform. Grow. Life coaching, NLP, and personal development at Ovoid Solution.',
-    images: ['/founder.jpg'],
+    title: 'Ovoid Solution | Strategic HR Mentorship & Life Coaching',
+    description: 'Empower. Transform. Grow. Strategic HR mentorship, life coaching, NLP, and personal development at Ovoid Solution.',
+    images: ['/priyanka-chhibber.jpg'],
   },
   icons: {
     icon: [
