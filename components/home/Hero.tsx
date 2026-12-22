@@ -194,7 +194,7 @@ export function Hero() {
                   {/* Accent bottom */}
                   <div className="mt-3 pt-3 border-t border-[#EDE7EE] flex items-center justify-between">
                     <p className="font-serif text-sm font-semibold italic text-[#865CB5]">Dr. Priyanka</p>
-                    <span className="font-sans text-[10px] font-bold text-[#6E6872] uppercase tracking-widest md:hidden">Lead Mentor</span>
+                    <span className="font-sans text-[10px] font-bold text-[#6E6872] uppercase tracking-widest md:hidden">Founder</span>
                   </div>
                 </div>
 

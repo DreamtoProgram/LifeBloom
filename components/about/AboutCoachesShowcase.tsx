@@ -25,7 +25,7 @@ const ABOUT_SLIDES: AboutCoachSlide[] = [
     image: '/priyanka-chhibber.jpg',
     imageAlt: 'Dr. Priyanka Chhibber — Professor, COD Human Resource Management & SHRM Certified Mentor at Ovoid Solution',
     paragraphs: [
-      'Dr. Priyanka Chhibber is a distinguished Professor and Coordinator (COD) of Human Resource Management at Lovely Professional University (LPU), Punjab, and Lead Mentor at Ovoid Solution.',
+      'Dr. Priyanka Chhibber is a distinguished Professor and Coordinator (COD) of Human Resource Management at Lovely Professional University (LPU), Punjab, and Founder at Ovoid Solution.',
       'A certified professional from the Society for Human Resource Management (SHRM), she brings over 15 years of academic rigor and deep expertise in talent management, organizational behavior, and strategic HR leadership.',
       'Dr. Chhibber mentors working professionals, managers, and aspiring leaders in developing strong managerial presence, mastering team dynamics, and successfully navigating high-impact workplace challenges.',
     ],
